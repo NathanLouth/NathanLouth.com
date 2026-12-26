@@ -151,3 +151,4 @@ header{display:block;min-height:0;background:var(--alt);padding:32px max(16px,ca
 
 /* stat cards: number top left, text bottom left */
 .years,.certs{justify-content:space-between;align-items:flex-start}
+.intro h1{margin-block:auto}
